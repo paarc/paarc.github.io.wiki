@@ -1,5 +1,5 @@
 Welcome to the paarc.github.io wiki!
-[Resources]
+[Resources](https://github.com/paarc/paarc.github.io/wiki/Resources)
 
 
 Wiki To-do list
