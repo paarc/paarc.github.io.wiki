@@ -1,4 +1,4 @@
-PAARC Fair
+This is the main landing page for the [2021 PAARC Fair](https://paarc.info/events/paarc_fair/) held on-line January 30-31 ([Eventbrite](https://www.eventbrite.com/e/paarc-fair-tickets-136738371149)).
 
 Schedule
 
