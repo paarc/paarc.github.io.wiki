@@ -2,13 +2,15 @@
 <details>
   <summary>World</summary>
   
-  ## United States
+  ## <details>
+  <summary>United States</summary>
   1. A numbered
   2. list
      * With some
      * Sub bullets
 
-  ## United Kingdom
+  ## <details>
+  <summary>United Kingdom</summary>
   1. A numbered
   2. list
      * With some
