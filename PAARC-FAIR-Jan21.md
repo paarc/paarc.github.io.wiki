@@ -13,3 +13,6 @@ January 30, 2021 (Day 1)
 - 12.15 - 12.45 PST / 15.15 - 15.45 EST: PAARC Collective Action Meeting
 - 12.45 - 13.00 PST / 15.45 - 16.00 EST: Break
 - 13.00 - 14.00 PST / 16.00 - 17.00 EST: Social Hour
+
+January 30, 2021 (Day 2)
+- Edit me
