@@ -1,26 +1,24 @@
 # Expand the tree below to explore the PAARC institutional network 
-<details>
+<details open>
   <summary>United States</summary>  
 
   <details>
-    <summary>University X</summary>
+    <summary>Add your University here X</summary>
 
-    1. Department of W
-       * Person Y1 [website](), [twitter]()
-    2. Department of J
-       * Person Y2 [website](), [twitter]()
-       * Person Y3 [website](), [twitter]()
+[Add your name here](google.com), PhD Student, Department of Astronomy ([twitter](twitter.com))
 
   </details>
 
 </details>
 
-<details>
+<details open>
   <summary>United Kingdom</summary>  
 
-    1. University of Bath
-       * Tanmoy Laskar [website](scholar.harvard.edu/laskar), [twitter](twitter.com/tanmoylaskar)
-    2. Department of J
-       * Person Y2 [website](), [twitter]()
-       * Person Y3 [website](), [twitter]()
+  <details>
+    <summary>University of Bath</summary>
+
+[Tanmoy Laskar](http://scholar.harvard.edu/laskar), Postdoc, Department of Physics ([twitter](http://twitter.com/tanmoylaskar))
+
+  </details>
+
 </details>
