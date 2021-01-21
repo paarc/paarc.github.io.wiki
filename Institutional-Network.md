@@ -6,21 +6,21 @@
   <details>
     <summary>Add your University here</summary>
 
-[Add your name here](google.com), PhD Student, Department of Astronomy ([twitter](twitter.com))
+[Add your name here](http://www.google.com), PhD Student, Department of Astronomy ([twitter](http://twitter.com))
 
   </details>
 
   <details>
     <summary>Add your University here</summary>
 
-[Add your name here](google.com), PhD Student, Department of Astronomy ([twitter](twitter.com))
+[Add your name here](http://www.google.com), PhD Student, Department of Astronomy ([twitter](http://twitter.com))
 
   </details>
 
   <details>
     <summary>Add your University here</summary>
 
-[Add your name here](google.com), PhD Student, Department of Astronomy ([twitter](twitter.com))
+[Add your name here](http://www.google.com), PhD Student, Department of Astronomy ([twitter](http://twitter.com))
 
   </details>
 
@@ -44,7 +44,7 @@
   <details>
     <summary>Add your University here</summary>
 
-[Add your name here](google.com), PhD Student, Department of Astronomy ([twitter](twitter.com))
+[Add your name here](http://www.google.com), PhD Student, Department of Astronomy ([twitter](http://twitter.com))
 
   </details>
 
