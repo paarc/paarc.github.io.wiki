@@ -8,4 +8,4 @@ The notekeeper from each session should
 
 This will open a blank page for you to take your notes. 
 
-[Sample Institution Name](paarfair-jan21-update-institutionname)
+[Sample Institution Name](paarfair-jan21-updates-institutionname)
