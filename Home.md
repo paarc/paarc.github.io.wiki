@@ -5,6 +5,6 @@ For new users, here are the next steps:
 2. You're welcome to try the formatting out in our [sandbox](sandbox)
 
 ### Contents
--[Resources](https://github.com/paarc/paarc.github.io/wiki/Resources)
--[Editing sandbox](sandbox)
--[Wiki to-do list](wiki-to-do-list)
+- [Resources](https://github.com/paarc/paarc.github.io/wiki/Resources)
+- [Editing sandbox](sandbox)
+- [Wiki to-do list](wiki-to-do-list)
