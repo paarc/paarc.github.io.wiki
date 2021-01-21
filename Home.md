@@ -7,5 +7,5 @@ For new users, here are the next steps:
 ### Contents
 - [Resources](https://github.com/paarc/paarc.github.io/wiki/Resources)
 - [Editing sandbox](sandbox)
-- [Institutional Network](institutional network)
+- [Institutional Network](institutional-network)
 - [Wiki to-do list](wiki-to-do-list)
